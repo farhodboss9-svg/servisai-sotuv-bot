@@ -1,0 +1,66 @@
+{
+ "_izoh": "Narxlar t.me/servisai24 kanalidagi 'Dekabr narxlari' postidan. O'zgartirsangiz, botga /yangila yozing. narx: so'mda, null = admin aytadi. dan: true = '...dan' deb yoziladi.",
+ "canva": {
+  "nom": "Canva PRO", "emoji": "canva",
+  "tavsif_uz": "Dizayn va tayyor shablonlar uchun Canva PRO obunasi.",
+  "tavsif_ru": "Подписка Canva PRO для дизайна и готовых шаблонов.",
+  "tariflar": [{"uz": "Canva PRO", "ru": "Canva PRO", "narx": 40000, "dan": true}]
+ },
+ "capcut": {
+  "nom": "CapCut PRO", "emoji": "capcut",
+  "tavsif_uz": "Video montaj, effektlar va shablonlar uchun CapCut PRO.",
+  "tavsif_ru": "CapCut PRO для монтажа видео, эффектов и шаблонов.",
+  "tariflar": [
+   {"uz": "1 oy", "ru": "1 месяц", "narx": 45000},
+   {"uz": "6 oy", "ru": "6 месяцев", "narx": 252000}
+  ]
+ },
+ "chatgpt": {
+  "nom": "ChatGPT Plus", "emoji": "chatgpt",
+  "tavsif_uz": "OpenAI yordamchisi ChatGPT Plus obunasi.",
+  "tavsif_ru": "Подписка ChatGPT Plus от OpenAI.",
+  "tariflar": [{"uz": "ChatGPT Plus", "ru": "ChatGPT Plus", "narx": 190000}]
+ },
+ "gemini": {
+  "nom": "Gemini Pro", "emoji": "gemini",
+  "tavsif_uz": "Google AI yordamchisi Gemini Pro obunasi.",
+  "tavsif_ru": "Подписка Gemini Pro от Google.",
+  "tariflar": [{"uz": "Gemini Pro", "ru": "Gemini Pro", "narx": 400000}]
+ },
+ "heygen": {
+  "nom": "HeyGen", "emoji": "heygen",
+  "tavsif_uz": "AI avatar va video yaratish uchun HeyGen, 1 500 kredit.",
+  "tavsif_ru": "HeyGen для AI-аватаров и видео, 1 500 кредитов.",
+  "tariflar": [{"uz": "1 oy", "ru": "1 месяц", "narx": 500000}]
+ },
+ "flow": {
+  "nom": "Flow Ultra", "emoji": "flow",
+  "tavsif_uz": "Google Flow Ultra: AI video yaratish.",
+  "tavsif_ru": "Google Flow Ultra: создание AI-видео.",
+  "tariflar": [{"uz": "Flow Ultra", "ru": "Flow Ultra", "narx": 700000}]
+ },
+ "antigravity": {
+  "nom": "Antigravity", "emoji": "antigravity",
+  "tavsif_uz": "Google Antigravity obunasi.",
+  "tavsif_ru": "Подписка Google Antigravity.",
+  "tariflar": [{"uz": "Antigravity", "ru": "Antigravity", "narx": 400000, "dan": true}]
+ },
+ "telegram": {
+  "nom": "Telegram Premium", "emoji": "telegram",
+  "tavsif_uz": "Telegram Premium (1, 3, 6 yoki 12 oy), Stars va sovg'alar.",
+  "tavsif_ru": "Telegram Premium (1, 3, 6 или 12 месяцев), Stars и подарки.",
+  "tariflar": [
+   {"uz": "1 oy", "ru": "1 месяц", "narx": null},
+   {"uz": "3 oy", "ru": "3 месяца", "narx": null},
+   {"uz": "6 oy", "ru": "6 месяцев", "narx": null},
+   {"uz": "12 oy", "ru": "12 месяцев", "narx": null},
+   {"uz": "Stars / sovg'a", "ru": "Stars / подарки", "narx": null}
+  ]
+ },
+ "raqam": {
+  "nom": "Virtual raqam", "nom_ru": "Виртуальный номер", "emoji": "raqam",
+  "tavsif_uz": "Telegram, WhatsApp, Google, Instagram va ChatGPT uchun virtual raqamlar (+998, +1, +44 va boshqalar).",
+  "tavsif_ru": "Виртуальные номера (+998, +1, +44 и другие) для Telegram, WhatsApp, Google, Instagram и ChatGPT.",
+  "tariflar": [{"uz": "Virtual raqam", "ru": "Виртуальный номер", "narx": null}]
+ }
+}

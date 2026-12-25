@@ -1,0 +1,17 @@
+# Render Blueprint (ixtiyoriy). Qo'lda "New > Web Service" qilsangiz, bu fayl kerak emas.
+services:
+  - type: web
+    name: servisai-sotuv-bot
+    runtime: python
+    plan: free
+    region: frankfurt
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    healthCheckPath: /
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: OWNER_ID
+        sync: false
+      - key: EMOJI_IDS
+        sync: false
