@@ -134,6 +134,8 @@ EMOJI_LIST = [
     ("raketa", "🚀", "Raketa / bajarildi"),
     ("yulduz", "⭐", "Yulduz"),
     ("sovga", "🎁", "Sovgʻa"),
+    ("lang_uz", "🇺🇿", "Oʻzbekcha"),
+    ("lang_ru", "🇷🇺", "Русский"),
 ]
 PLAIN = {k: p for k, p, _ in EMOJI_LIST}
 EMOJI_NAMES = {k: n for k, _, n in EMOJI_LIST}
@@ -155,7 +157,43 @@ def emoji_env_line() -> str:
 
 
 # kalit -> {"id": custom_emoji_id, "alt": "🎬"}. Avval .env/Render dagi EMOJI_IDS, ustidan data/emoji.json
-emoji_ids: dict[str, dict] = {**parse_emoji_env(EMOJI_IDS_ENV), **load_json(EMOJI_FILE, {})}
+# Public Telegram custom emoji defaults; owner configuration still takes precedence.
+DEFAULT_EMOJI_IDS = {
+    "logo": {"id": "5289763682614555005", "alt": "🤖"},
+    "salom": {"id": "5289699438493739373", "alt": "👋"},
+    "olov": {"id": "5289748096178238824", "alt": "🔥"},
+    "katalog": {"id": "5289951205181665593", "alt": "📦"},
+    "narx": {"id": "5289706559549518215", "alt": "🏷️"},
+    "savat": {"id": "5289757631005638268", "alt": "📩"},
+    "tasdiq": {"id": "5289995769762328650", "alt": "✅"},
+    "soat": {"id": "5290024095071646060", "alt": "⏳"},
+    "savol": {"id": "5289534967016109276", "alt": "🎧"},
+    "admin": {"id": "5289852657157058422", "alt": "🔎"},
+    "kanal": {"id": "5289809106188674926", "alt": "📢"},
+    "raketa": {"id": "5289559886416361637", "alt": "🚀"},
+    "yulduz": {"id": "5289620819117388885", "alt": "✨"},
+    "gemini": {"id": "5289863025208111982", "alt": "💎"},
+    "canva": {"id": "5256251637646787356", "alt": "🤖"},
+    "capcut": {"id": "5375464961822695044", "alt": "🎬"},
+    "chatgpt": {"id": "5255760585445901285", "alt": "🤖"},
+    "heygen": {"id": "5190458330719461749", "alt": "🧑‍💻"},
+    "flow": {"id": "5375309569905938163", "alt": "📹"},
+    "antigravity": {"id": "5319139188744936824", "alt": "🛸"},
+    "telegram": {"id": "5206615520945666304", "alt": "✈️"},
+    "raqam": {"id": "5407025283456835913", "alt": "📱"},
+    "tolov": {"id": "5213249540315971638", "alt": "👝"},
+    "bekor": {"id": "5465665476971471368", "alt": "❌"},
+    "telefon": {"id": "5467539229468793355", "alt": "📞"},
+    "sayt": {"id": "5399898266265475100", "alt": "🌍"},
+    "til": {"id": "5370765563226236970", "alt": "🗣"},
+    "orqaga": {"id": "5963223853231509569", "alt": "⬅️"},
+    "uy": {"id": "5465226866321268133", "alt": "🏠"},
+    "pastga": {"id": "5470177992950946662", "alt": "👇"},
+    "sovga": {"id": "5199749070830197566", "alt": "🎁"},
+    "lang_uz": {"id": "5465199760782665460", "alt": "🇺🇿"},
+    "lang_ru": {"id": "5467784510756104319", "alt": "🇷🇺"},
+}
+emoji_ids: dict[str, dict] = {**DEFAULT_EMOJI_IDS, **parse_emoji_env(EMOJI_IDS_ENV), **load_json(EMOJI_FILE, {})}
 premium = {"on": True, "fails": 0}
 
 
@@ -435,8 +473,8 @@ def prod_desc(lang: str, p: dict) -> str:
 
 def v_lang():
     return _MARK.sub(lambda m: e(m.group(1)), LANG_PICK), ikb([[
-        btn("Oʻzbekcha", None, cb="lang:uz"),
-        btn("Русский", None, cb="lang:ru"),
+        btn("Oʻzbekcha", "lang_uz", cb="lang:uz"),
+        btn("Русский", "lang_ru", cb="lang:ru"),
     ]])
 
 
